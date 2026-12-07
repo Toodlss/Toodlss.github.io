@@ -46,7 +46,7 @@ nav {
     /* Spaces the links out from each other */
     list-style: none;
     /* Removes bullet points */
-    margin: 0;
+    margin: 20px 0;
     padding: 0;
 }
 
