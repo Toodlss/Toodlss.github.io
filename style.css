@@ -41,7 +41,7 @@ nav {
 
 .nav-links {
     display: flex;
-    gap: 10px;
+    gap: 0px;
     /* Spaces the links out from each other */
     list-style: none;
     /* Removes bullet points */
