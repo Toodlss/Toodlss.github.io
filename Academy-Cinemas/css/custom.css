@@ -266,7 +266,6 @@ input[type="focus"]:focus {
 footer {
     border-top: 5px solid var(--main-color);
     background-color: rgba(0, 0, 0, 0.6);
-    margin: 0px -15px 0px -15px;
 }
 
 .footer-text {
@@ -278,6 +277,13 @@ footer {
 .footer-img {
     width: auto;
     height: 130px;
+}
+
+.footer-contact{
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 10px;
+    width: fit-content;
 }
 
 /*POPOVERS*/

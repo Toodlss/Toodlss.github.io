@@ -31,7 +31,7 @@ header p {
 
 /* Navigation */
 nav {
-    background-color: #444;
+    background-color: #222;
     display: flex;
     justify-content: center;
     padding: 10px 16px;
@@ -97,22 +97,18 @@ footer {
     margin-top: 40px;
 }
 
-#contact {
-    text-align: left;
-    padding: 50px 20px;
-    background-color: #f4f4f4;
-}
-
-#contact a {
-    color: #2575fc;
+footer a {
+    color: #279;
     text-decoration: none;
-    font-weight: bold;
-    transition: 0.3s ease;
+    font-size: 20px;
 }
 
-#contact a:hover {
-    color: #6a11cb;
+footer a:hover {
+    color: var(--accent-color);
+    scale: 1.15;
+    transition: scale 0.3 ease-out;
 }
+
 
 .project-link {
     text-decoration: none;
