@@ -5,6 +5,11 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 60px;
+}
+
 body {
     background-color: #f4f4f4;
     color: #333;
@@ -46,6 +51,7 @@ nav {
     /* sticks to the top of the screen */
     z-index: 10;
     /* stays above content scrolling underneath */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 .nav-links {
@@ -135,6 +141,7 @@ footer a:hover {
 
 #about>section {
     flex: 1 1 250px;
+    margin: 0;
 }
 
 #skills {
