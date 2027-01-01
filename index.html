@@ -27,23 +27,32 @@
   </nav>
 
   <!-- About Section -->
-  <section id="about">
-    <h2>About Me</h2>
-    <p style="text-indent: 10px;">
-      I’m a beginner software developer who has used HTML and CSS to create
-      websites. I have also familiarized myself with Java, Python and C# and have
-      learned the basics of SQL. This portfolio showcases some of my projects,
-      provides my contact information, and includes links to my GitHub,
-      where you can find more of my work.
-    </p>
-    <br>
-    <p style="text-indent: 10px;">
+  <div id="about" class="row">
+    <section id="about-me" class="card">
+      <h2>About Me</h2>
+      <p>
+        I’m a beginner software developer who has used HTML and CSS to create
+        websites. I have also familiarized myself with Java, Python and C# and have
+        learned the basics of SQL. This portfolio showcases some of my projects,
+        provides my contact information, and includes links to my GitHub,
+        where you can find more of my work.
+      </p>
+      <p>
+        Outside of programming, I enjoy playing video games and the guitar.
+        I love learning new skills, improving my development abilities,
+        and taking on new projects.
+      </p>
+    </section>
 
-      Outside of programming, I enjoy playing video games and the guitar.
-      I love learning new skills, improve my development abilities,
-      and take on new projects.
-    </p>
-  </section>
+    <section id="skills" class="card">
+      <h2>Skills</h2>
+      <ul>
+        <li><strong>Languages:</strong> HTML, CSS, Java, Python, C# and SQL.</li>
+        <li><strong>Frameworks:</strong> Bootstrap</li>
+        <li><strong>Tools:</strong> Visual Studio, Django</li>
+      </ul>
+    </section>
+  </div>
 
   <!-- Projects Section -->
   <section>
@@ -115,6 +124,9 @@
       <a class="bi bi-file-earmark-text-fill"
         href="https://docs.google.com/document/d/1kjhPe_9Bqmi9ycMX9lckF59h-NpUZHLRDqAdA4Li2pM/preview?tab=t.0"
         target="_blank"></a>
+      <a class="bi bi-download"
+        href="https://docs.google.com/document/d/1kjhPe_9Bqmi9ycMX9lckF59h-NpUZHLRDqAdA4Li2pM/export?format=pdf"
+        aria-label="Download resume" title="Download resume"></a>
     </div>
     <p>© <span id="year">2026</span> Kaden Bilyeu</p>
   </footer>
