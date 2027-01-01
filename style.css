@@ -15,9 +15,14 @@ body {
 header {
     background-color: #279;
     color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     text-align: center;
     padding: 40px 20px;
     margin: 0px;
+    min-height: 45vh;
 }
 
 header h1 {
@@ -68,7 +73,7 @@ nav a:hover {
 
 /* Sections */
 section {
-    max-width: 900px;
+    max-width: 1300px;
     margin: 40px auto;
     padding: 0 20px;
 }
@@ -123,10 +128,12 @@ footer a:hover {
     display: flex;
     flex-wrap: wrap;
     gap: 1rem;
-    margin: 0 270px;
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 0 20px;
 }
 
-#about > section {
+#about>section {
     flex: 1 1 250px;
 }
 
