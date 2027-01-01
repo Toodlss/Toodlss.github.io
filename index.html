@@ -116,9 +116,11 @@
         href="https://docs.google.com/document/d/1kjhPe_9Bqmi9ycMX9lckF59h-NpUZHLRDqAdA4Li2pM/preview?tab=t.0"
         target="_blank"></a>
     </div>
-    <p>© 2026 Kaden Bilyeu</p>
+    <p>© <span id="year">2026</span> Kaden Bilyeu</p>
   </footer>
-
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 
 </html>
